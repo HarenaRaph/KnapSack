@@ -9,7 +9,7 @@
 
 # Sac à dos 0–1 — compte rendu
 
-**Groupe :** … (5 étudiants au plus) · **Mention et niveau :** …
+**Groupe : HAVAR (5 étudiants)** … (5 étudiants au plus) · **Mention et niveau :IMTICIA 4** …
 
 | Membre (NOM, prénom) | Compte GitHub |
 |---|---|
@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | **Dépôt** | https://github.com/https://github.com/HarenaRaph/KnapSack/|
-| **Adresse renseignée dans le [formulaire de rendu](https://docs.google.com/forms/d/e/1FAIpQLSfdw0EA7a1sWar1eDTjVG7BGPA1To9a1hycb2p0MtQXJVK3vQ/viewform)** | Oui / Non |
-| **Date du dernier commit** | … |
+| **Adresse renseignée dans le [formulaire de rendu](https://docs.google.com/forms/d/e/1FAIpQLSfdw0EA7a1sWar1eDTjVG7BGPA1To9a1hycb2p0MtQXJVK3vQ/viewform)** | Oui |
+| **Date du dernier commit** | 02 Décembre 2026 |
 
 Sujet : [github.com/AndryRAB/hackathon-sac-a-dos](https://github.com/AndryRAB/hackathon-sac-a-dos) · ISPM — [www.ispm-edu.com](https://www.ispm-edu.com)
 
@@ -36,7 +36,7 @@ Sujet : [github.com/AndryRAB/hackathon-sac-a-dos](https://github.com/AndryRAB/ha
 | **Bibliothèques utilisées** (et pourquoi) | random (générateur pseudo-aléatoire reproductible), math (exponentielle du softmax), json (lecture des instances), csv (export des mesures), matplotlib (courbe de température)|
 | **Générateur pseudo-aléatoire** | Module random de Python, initialisé par random.seed(graine) au début de chaque série de tentatives |
 | **Graines** |101, 202, 303 |
-| **Tentatives par graine et par réglage** | … |
+| **Tentatives par graine et par réglage** |300 |
 
 Commandes pour relancer chaque expérience, depuis la racine du dépôt :
 
@@ -315,9 +315,11 @@ Erreurs repérées dans des réponses de l'IA :
 
 | Membre | Contributions principales (parties, fichiers, fonctions) |
 |---|---|
-| … | … |
-| … | … |
-| … | … |
+| Antsa | classes de bases, fonction valider et vérifier témoin |
+| Harena | fonction traitement fichier json, choisir et  tentative  taux_succès, courbe,... |
+| Rico | solveur à budget, qualités: génération des données csv |
+| Ranto | tirage pondere, fonction export csv, courbe et enregistrement csv |
+| Vazo | application des fonctions sur les fichiers json, courbe graphique |
 
 ---
 
@@ -334,6 +336,8 @@ Nous certifions que ce compte rendu décrit fidèlement le travail du groupe, qu
 
 | Membre | Date |
 |---|---|
-| … | … |
-| … | … |
-| … | … |
+| Antsa | 02 Décembre 2026 |
+| Harena | 02 Décembre 2026 |
+| Rico | 02 Décembre 2026 |
+| Vazo | 02 Décembre 2026 |
+| Ranto | 02 Décembre 2026 |
